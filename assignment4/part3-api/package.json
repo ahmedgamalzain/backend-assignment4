@@ -1,0 +1,27 @@
+{
+  "name": "assignment4-store-api",
+  "version": "1.0.0",
+  "description": "Assignment 4 - Part 3: RESTful API for a small retail store (products, suppliers, sales) built with Node.js, Express.js and MySQL.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed": "node scripts/seed.js"
+  },
+  "keywords": [
+    "express",
+    "mysql",
+    "rest-api",
+    "assignment"
+  ],
+  "author": "Ahmed Gamal Zain",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mysql2": "^3.11.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
